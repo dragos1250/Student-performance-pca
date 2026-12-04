@@ -57,3 +57,8 @@ Running `main.py` reproduces all tables and charts in `outputs/`:
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
+2. Place `StudentPerformanceFactors.csv` inside `data/` and run:
+   ```bash
+   python main.py
+   ```
